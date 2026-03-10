@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta 
+     name="viewport" 
+     content="width=device-width, initial-scale=1.0">
+    <meta 
+     name="description" 
+     content="åæ ãæÞÚ ÈÉ ßá ãÇ ÊÍÊÇÌ ßá ãÓÊÎÏã ááÇÌåÒÉ ÇáÇáßÊÑæäíå 
+     Çæ ãåÊã ÈåÐÇ ÇáãÌÇá ">
+    <meta 
+     name="keywords"
+     content=" ßãÈíæÊÑ , ÌÑÇÈÇÊ 
+     , ÍÇãá åæÇÊÝ , ÓãÇÚÇÊ
+      , Ïí Ìí , åæÇÊÝ , áÇÈÊæÈÇÊ , 
+      win 10 , win 11, win 7 , 
+       win xp, ÔæÇÍä , ÝæÏÇÝæä 
+       , ÇæÑÇäÌ  , ÇÊÕáÇÊ 
+      , æí ,  mosa,">
+    <title>MOSA</title>
+</head>
+<body>
+ <header>
+   <!-- logo project is a speed mouse-->
+    <div class="logo">
+       <img src="" alt="">
+   </div>
+  <!-- now i can't make it -->
+    <div class="search">
+     <input 
+      type="search"
+      name="search"
+      id="search">
+      <input
+       type="submit"
+       value="ÈÍË">
+    </div>
+    <div class="title">
+       <!--it's a nickname -->
+      <h1><a href="#">MOSA</a></h1>
+    </div>
+ </header> 
+ <section>
+    <!--photo-product-->
+    <div class="photo">
+        <img
+         src=""
+         alt="">
+    </div>
+   <!-- descriptiom and supmit to log in -->
+    <div class="pasu">
+       <pre><p>L    orem ipsum dolor  
+        sit amet consectetur adipisicing 
+        elit. Voluptatibus perferendis 
+        veritatis repellat, non
+         iusto labore? Labore nostrum
+          repellendus harum culpa
+          consequuntur 
+        blanditiis eius 
+        voluptatem corporis quos quis,
+         ipsum veniam adipisci.</p>
+      </pre>
+     <input 
+      type="submit"
+      name="ÏÎæá" 
+      id="sup">
+    </div>
+ </section>
+ <footer>
+    <!-- but information about project -->
+    <div class="information">
+        <address><a href="#">address</a></address>
+        <a href="#">phone</a>
+        <a href="#">about</a>
+    </div>
+    <div class="develper">
+       <pre>       
+         <!-- <devoloped by>    -->
+         <H2>MOSA</H2>
+       </pre>
+    </div>
+   <!-- my acouts -->
+    <div class="acouts">
+        <a 
+         href="#" 
+         target="_blank">FACRBOOK</a>
+        <a 
+         href="#" 
+         target="_blank">INSRA</a>
+        <a 
+         href="#" 
+         target="_blank">x</a>
+        <a 
+         href="#" 
+         target="_blank">youtupe</a>
+    </div>
+ </footer>
+</body>
+</html>
+
+
+<link href='https://unpkg.com/css.gg@2.0.0/icons/css/menu-round.css' rel='stylesheet'>
+<i class="gg-menu-round"></i>
+
+
+ <link href='https://unpkg.com/css.gg@2.0.0/icons/css/shopping-cart.css' rel='stylesheet'>
+<i class="gg-shopping-cart"></i>
+
+<link href='https://unpkg.com/css.gg@2.0.0/icons/css/twitter.css' rel='stylesheet'>
+<i class="gg-twitter"></i>
+
+<i class="fa-brands fa-telegram"></i>
+

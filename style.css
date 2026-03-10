@@ -1,0 +1,1011 @@
+body{
+    background-image: linear-gradient(to bottom ,rgb(94, 196, 94), rgb(159, 185, 160));
+}
+header{
+    height: 55px;
+    display: flex;
+    position: relative;
+    background-color: transparent;
+    box-shadow: black 2px 2px 3px;
+    z-index: 2;
+    
+}
+.search-button {
+    padding: 10px 20px;
+    background-color: #1e4465b8;
+    color: white;
+    border: none;
+    border-radius:30px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.search-bar {
+    width: 200px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    font-size: 16px;
+}
+form{
+    position: absolute;
+    left: 270px;
+    top: 5px;
+}
+.title h1 a{
+    text-decoration: none;
+    color: rgb(11, 12, 31);
+    position: absolute;
+    right: 5px;
+    top: 4px;
+}
+.logo img{
+    width: 111px;
+    margin-bottom: 30px;
+    position: absolute;
+    top: -29px;
+
+}
+section{
+    height: 700px;
+    width: 100%;
+    position: relative;
+}
+section .pasu p{
+    font-size: 30px;
+    max-width: 300px;
+}
+section .pasu .supmit {
+    padding: 0px 20px;
+    text-decoration: none;
+    background-color:  #1e4465b8;
+    border-radius: 5px;
+    border: solid black 1px;
+    position: absolute;
+    top: 300px;
+    transition-duration: 0.9s;
+    transition-property: all;
+}
+section .pasu .supmit{
+    
+}
+section .pasu .supmit a{
+    text-decoration: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    max-width: 300px;
+}
+section .pasu .supmit:hover{
+    font-size: 30px;
+    padding:0px 30px 0px ;
+    margin-left: 10px;
+}
+section img{
+    width: 434px;
+    height: 331px;
+    position: absolute;
+    right: 0px;
+    top: 50px;
+    animation-name: img;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-play-state: running;
+    animation-duration: 1.5s;
+    max-width: 300px;
+}
+@keyframes img{
+    0%{
+        position: absolute;
+        right: 0px;
+        top: 50px;
+        border-bottom:solid 2px 3px #ffffff;
+    }
+    25%{
+        position: absolute;
+        right: 0px;
+        top: 30px;
+    }
+}
+footer{
+    width: inherit;
+    height: 100px;
+    display: flex;
+    position: relative;
+}
+.acounts{
+position: absolute;
+bottom: 0px;
+left: 340px;
+text-align: center;
+}
+.acounts a{
+padding: 10px;
+text-decoration: none;
+color: black;
+font-size: 20px; 
+border-radius: 10px;
+margin: 10px;
+max-width: 300px;
+}
+.acounts a img{
+    width: 40px;
+    height: 40px;
+}
+footer .developer{
+    width: 100%;
+}
+footer .developer span{
+    display: inline-block;
+    font-size: 20px;
+    color: rgb(133, 50, 112);
+}
+footer .developer h2{
+    margin-left:20px ;
+    display: inline;
+    font-size: 20px;
+}
+@media (min-width:1201px){
+    body{
+        background-image: linear-gradient(to bottom ,rgb(94, 196, 94), rgb(159, 185, 160));
+    }
+    header{
+        height: 55px;
+        display: flex;
+        position: relative;
+        background-color: transparent;
+        box-shadow: black 2px 2px 3px;
+        z-index: 2;
+        
+    }
+    .search-button {
+        padding: 2px 26px;
+        background-color: #1e4465b8;
+        color: white;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        font-size: 25px;
+    }
+    .search-bar {
+        width: 251px;
+        padding: 7px;
+        border: 1px solid #ccc;
+        border-radius: 30px;
+        font-size: 18px;
+    }
+    form{
+        padding: 2px 26px;
+        color: white;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        font-size: 25px;
+    }
+    .title h1 a{
+        text-decoration: none;
+        color: rgb(11, 12, 31);
+        position: absolute;
+        right: 5px;
+        top: -3px;
+        font-size: 56px;
+    }
+    .logo img{
+        width: 159px;
+        margin-bottom: 30px;
+        position: absolute;
+        top: -50px;
+        left: -18px;
+    }
+    section{
+        height: 600px;
+        width: 100%;
+        position: relative;
+    }
+    .photo{
+        width: 200px;
+        height: 200px;
+    }
+    section .pasu p{
+        font-size: 57px;
+        max-width: 300px;
+        position: absolute;
+        top: -7px;
+        left: auto;
+    }
+    section .pasu .supmit {
+        padding: 8px 71px;
+        text-decoration: none;
+        background-color: #1e4465b8;
+        border-radius: 5px;
+        border: solid black 1px;
+        font-size: 30px;
+        position: absolute;
+        top: 411px;
+        left: 5px;
+        transition-duration: 0.9s;
+        transition-property: all;
+    }
+    
+    }
+    section .pasu .supmit a{
+        text-decoration: none;
+        border-radius: 5px;
+        color: white;
+        cursor: pointer;
+    }
+    section img{
+        width: 450px;
+        height: 311px;
+        position: absolute;
+        right:-4px;
+        top: 207px;
+        animation-name: img;
+        animation-iteration-count: infinite;
+        animation-timing-function: linear;
+        animation-play-state: running;
+        animation-duration: 1.5s;
+    }
+    @keyframes img{
+        0%{
+            position: absolute;
+            right: -4px;
+            top:207px;
+            border-bottom:solid 2px 3px #ffffff;
+        }
+        25%{
+            position: absolute;
+            right: -4px;
+            top: 163px;
+        }
+    }
+    footer{
+        width: inherit;
+        height: 115px;
+        display: flex;
+        position: relative;
+    }
+    .acounts{
+    position: absolute;
+    bottom: 0px;
+    left: 20px;
+    text-align: center;
+    float: right;
+    }
+    .acounts a{
+        margin: 1px;
+        max-width: 300px;
+        padding:93px;
+    }
+    .acounts a img{
+        width: 50px;
+        height: 50px;
+    }
+    footer .developer{
+        width: 100%;
+    }
+    footer .developer span{
+        display: inline-block;
+        font-size: 35px;
+        color: rgb(133, 50, 112);
+    }
+    footer .developer h2{
+        margin-left:20px ;
+        display: inline;
+        font-size: 32px;
+    }
+@media (max-width:1200px){
+
+    body{
+        background-image: linear-gradient(to bottom rgb(94, 196, 94), rgb(159, 185, 160));
+    }
+    header{
+        height: 55px;
+        display: flex;
+        position: relative;
+        background-color: transparent;
+        box-shadow: black 2px 2px 3px;
+        z-index: 2;
+        
+    }
+    .search-button {
+        padding: 9px 14px ;
+        background-color: #1e4465b8;
+        color: white;
+        border: none;
+        border-radius:30px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+    .search-bar {
+        width: 180px;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 30px;
+        font-size: 16px;
+    }
+    form{
+        position: absolute;
+        left: 245px;
+        top: 5px;
+    }
+    .title h1 a{
+        text-decoration: none;
+        color: rgb(11, 12, 31);
+        position: absolute;
+        right: 37px;
+        top: 4px;
+    }
+    .logo img{
+        width: 163px;
+        margin-bottom: 30px;
+        position: absolute;
+        top: -58px;
+        left: -25px;
+    }
+    section{
+        height: 400px;
+        width: 100%;
+        position: relative;
+    }
+    section .pasu p{
+        font-size: 50px;
+        max-width: 300px;
+    }
+    section .pasu .supmit {
+        padding: 0px 20px;
+        text-decoration: none;
+        background-color:  #1e4465b8;
+        border-radius: 5px;
+        border: solid black 1px;
+        font-size:30px ;
+        position: absolute;
+        top: 250px;
+        transition-duration: 0.9s;
+        transition-property: all;
+    
+    }
+    section .pasu .supmit a{
+        text-decoration: none;
+        border-radius: 5px;
+        color: white;
+        cursor: pointer;
+    }
+    section img{
+        width: 450px;
+        height: 284px;
+        position: absolute;
+        right: 0px;
+        top: 40px;
+        animation-name: img;
+        animation-iteration-count: infinite;
+        animation-timing-function: linear;
+        animation-play-state: running;
+        animation-duration: 1.5s;
+    }
+    @keyframes img{
+        0%{
+            position: absolute;
+            right: 0px;
+            top:40px;
+            border-bottom:solid 2px 3px #ffffff;
+        }
+        25%{
+            position: absolute;
+            right: 0px;
+            top: 20px;
+        }
+    }
+    footer{
+        width: inherit;
+        height: 100px;
+        display: flex;
+        position: relative;
+    }
+    .acounts{
+    position: absolute;
+    bottom: 0px;
+    left: 260px;
+    text-align: center;
+    float: right;
+    }
+.acounts a {
+        color: black;
+        font-size: 20px;
+        border-radius: 10px;
+        margin: 10px;
+        max-width: 300px;
+        padding: 78px;
+    }
+    .acounts a img{
+        width: 50px;
+        height: 50px;
+    }
+    footer .developer{
+        width: 100%;
+    }
+    footer .developer span{
+        display: inline-block;
+        font-size: 20px;
+        color: rgb(133, 50, 112);
+    }
+    footer .developer h2{
+        margin-left:20px ;
+        display: inline;
+        font-size: 20px;
+    }
+    }
+@media (max-width:1000px){
+
+    body{
+        background-image: linear-gradient(to bottom rgb(94, 196, 94), rgb(159, 185, 160));
+    }
+    header{
+        height: 55px;
+        display: flex;
+        position: relative;
+        background-color: transparent;
+        box-shadow: black 2px 2px 3px;
+        z-index: 2;
+        
+    }
+    .search-button {
+        padding: 9px 14px ;
+        background-color: #1e4465b8;
+        color: white;
+        border: none;
+        border-radius:30px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+    .search-bar {
+        width: 180px;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 30px;
+        font-size: 16px;
+    }
+    form{
+        position: absolute;
+        left: 245px;
+        top: 5px;
+    }
+    .title h1 a{
+        text-decoration: none;
+        color: rgb(11, 12, 31);
+        position: absolute;
+        right: 37px;
+        top: 4px;
+    }
+    .logo img{
+        width: 163px;
+        margin-bottom: 30px;
+        position: absolute;
+        top: -58px;
+        left: -25px;
+    }
+    section{
+        height: 400px;
+        width: 100%;
+        position: relative;
+    }
+    section .pasu p{
+        font-size: 37px;
+        max-width: 300px;
+        position: absolute;
+        left: 15px;
+        bottom: 182px;
+    }
+    section .pasu .supmit {
+        padding: 0px 20px;
+        text-decoration: none;
+        background-color:  #1e4465b8;
+        border-radius: 5px;
+        border: solid black 1px;
+        font-size:30px ;
+        position: absolute;
+        top: 200px;
+        left: 27px;
+        transition-duration: 0.9s;
+        transition-property: all;
+        
+    }
+    section .pasu .supmit a{
+        text-decoration: none;
+        border-radius: 5px;
+        color: white;
+        cursor: pointer;
+    }
+    section img{
+        width: 450px;
+        height: 284px;
+        position: absolute;
+        right: 0px;
+        top: 40px;
+        animation-name: img;
+        animation-iteration-count: infinite;
+        animation-timing-function: linear;
+        animation-play-state: running;
+        animation-duration: 1.5s;
+    }
+    @keyframes img{
+        0%{
+            position: absolute;
+            right: 0px;
+            top:40px;
+            border-bottom:solid 2px 3px #ffffff;
+        }
+        25%{
+            position: absolute;
+            right: 0px;
+            top: 20px;
+        }
+    }
+    footer{
+        width: inherit;
+        height: 100px;
+        display: flex;
+        position: relative;
+    }
+    .acounts{
+        position: absolute;
+        bottom: 0px;
+        left: 150px;
+        text-align: center;
+        float: right;
+    }
+    .acounts a{
+        padding: 2px;
+        text-decoration: none;
+        color: black;
+        font-size: 20px;
+        border-radius: 10px;
+        margin: 30px;
+    }
+    .acounts a img{
+        width: 50px;
+        height: 50px;
+    }
+    footer .developer{
+        width: 100%;
+    }
+    footer .developer span{
+        display: inline-block;
+        font-size: 20px;
+        color: rgb(133, 50, 112);
+    }
+    footer .developer h2{
+        margin-left:20px ;
+        display: inline;
+        font-size: 20px;
+    }
+    }
+    @media (max-width:600px){
+        body{
+            background-image: linear-gradient(to bottom ,rgb(94, 196, 94), rgb(159, 185, 160));
+        }
+        header{
+            height: 55px;
+            display: flex;
+            position: relative;
+            background-color: transparent;
+            box-shadow: black 2px 2px 3px;
+            z-index: 2;
+            
+        }
+        .search-button {
+            padding: 4px 3px;
+            background-color: #1e4465b8;
+            color: white;
+            border: none;
+            border-radius:30px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .search-bar {
+            width: 90px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 30px;
+            font-size: 16px;
+        }
+        form{
+            position: absolute;
+            left: 87px;
+            top: 5px;
+        }
+        .title h1 a{
+            text-decoration: none;
+            color: rgb(11, 12, 31);
+            position: absolute;
+            right: 2px;
+            top: 4px;
+        }
+        .logo img{
+            width: 111px;
+            margin-bottom: 30px;
+            position: absolute;
+            top: -29px;
+            left: -25px;
+        }
+        section{
+            height: 600px;
+            width: 100%;
+            position: relative;
+        }
+        section .pasu p{
+            font-size: 28px;
+            max-width: 300px;
+            position: absolute;
+            top: -7px;
+        }
+        section .pasu .supmit {
+            padding: 0px 20px;
+            text-decoration: none;
+            background-color:  #1e4465b8;
+            border-radius: 5px;
+            border: solid black 1px;
+            font-size:30px ;
+            position: absolute;
+            top: 200px;
+            transition-duration: 0.9s;
+            transition-property: all;
+        
+        }
+        section .pasu .supmit a{
+            text-decoration: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+        }
+        section img{
+            width: 450px;
+            height: 311px;
+            position: absolute;
+            right: 0px;
+            top: 207px;
+            animation-name: img;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+            animation-play-state: running;
+            animation-duration: 1.5s;
+        }
+        @keyframes img{
+            0%{
+                position: absolute;
+                right: 0px;
+                top:207px;
+                border-bottom:solid 2px 3px #ffffff;
+            }
+            25%{
+                position: absolute;
+                right: 0px;
+                top: 160px;
+            }
+        }
+        footer{
+            width: inherit;
+            height: 100px;
+            display: flex;
+            position: relative;
+        }
+        .acounts{
+            position: absolute;
+            bottom: 0px;
+            left: 44px;
+            text-align: center;
+            float: right;
+        }
+        .acounts a{
+            padding: 2px;
+            text-decoration: none;
+            color: black;
+            font-size: 20px;
+            border-radius: 10px;
+            margin: 20px;
+        }
+        .acounts a img{
+            width: 30px;
+            height: 30px;
+        }
+        footer .developer{
+            width: 100%;
+        }
+        footer .developer span{
+            display: inline-block;
+            font-size: 20px;
+            color: rgb(133, 50, 112);
+        }
+        footer .developer h2{
+            margin-left:20px ;
+            display: inline;
+            font-size: 20px;
+        }
+        }
+        
+@media (max-width:400px){
+        body{
+            background-image: linear-gradient(to bottom ,rgb(94, 196, 94), rgb(159, 185, 160));
+        }
+        header{
+            height: 55px;
+            display: flex;
+            position: relative;
+            background-color: transparent;
+            box-shadow: black 2px 2px 3px;
+            z-index: 2;
+    
+            } 
+        .search-button {
+            padding: 4px 3px;
+            background-color: #1e4465b8;
+            color: white;
+            border: none;
+            border-radius:30px;
+            cursor: pointer;
+            font-size: 16px;
+            } 
+        .search-bar {
+            width: 90px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 30px;
+            font-size: 16px;
+        }
+        form{
+            position: absolute;
+            left: 87px;
+            top: 5px;
+        }
+        .title h1 a{
+            text-decoration: none;
+            color: rgb(11, 12, 31);
+            position: absolute;
+            right: 2px;
+            top: 4px;
+        }
+        .logo img{
+            width: 111px;
+            margin-bottom: 30px;
+            position: absolute;
+            top: -29px;
+            left: -25px;
+        }
+        section{
+            height: 600px;
+            width: 100%;
+            position: relative;
+        }
+        section .pasu p{
+            font-size: 28px;
+            max-width: 300px;
+            position: absolute;
+            top: -7px;
+        }
+        section .pasu .supmit {
+            padding: 0px 20px;
+            text-decoration: none;
+            background-color:  #1e4465b8;
+            border-radius: 5px;
+            border: solid black 1px;
+            font-size:30px ;
+            position: absolute;
+            top: 200px;
+            transition-duration: 0.9s;
+            transition-property: all;
+        }
+        section .pasu .supmit a{
+            text-decoration: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+        }
+        section img{
+            width: 450px;
+            height: 311px;
+            position: absolute;
+            right: 0px;
+            top: 207px;
+            animation-name: img;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+            animation-play-state: running;
+            animation-duration: 1.5s;
+        }         
+        @keyframes img{
+            0%{
+                position: absolute;
+                right: 0px;
+                top:207px;
+                border-bottom:solid 2px 3px #ffffff;
+            }
+            25%{
+                position: absolute;
+                right: 0px;
+                top: 160px;
+            }
+        }
+        footer{
+            width: inherit;
+            height: 100px;
+            display: flex;
+            position: relative;
+        }
+        .acounts{
+            position: absolute;
+            bottom: 0px;
+            left: 44px;
+            text-align: center;
+            float: right;
+        }
+        .acounts a{
+            padding: 2px;
+            text-decoration: none;
+            color: black;
+            font-size: 20px;
+            border-radius: 10px;
+            margin: 10px;
+        }
+        .acounts a img{
+            width: 30px;
+            height: 30px;
+        }
+        footer .developer{
+            width: 100%;
+        }
+        footer .developer span{
+            display: inline-block;
+            font-size: 20px;
+            color: rgb(133, 50, 112);
+        }
+        footer .developer h2{
+            margin-left:20px ;
+            display: inline;
+            font-size: 20px;
+}
+}
+@media (max-width:300px){ 
+        body{    
+        background-image: linear-gradient(to bottom ,rgb(94, 196, 94), rgb(159, 185, 160));
+        }
+        header{
+            height: 55px;
+            display: flex;
+            position: relative;
+            background-color: transparent;
+            box-shadow: black 2px 2px 3px;
+            z-index: 2;
+        
+        }
+        .search-button {
+            padding: 0px 0px;
+            background-color: #1e4465b8;
+            color: white;
+            border: none;
+            border-radius:30px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .search-bar {
+            width: 70px;
+            padding: 1px;
+            border: 1px solid #ccc;
+            border-radius: 30px;
+            font-size: 16px;
+        }
+        form{
+            position: absolute;
+            left: 65px;
+            top: 15px;
+        }
+        .title h1 a{
+            text-decoration: none;
+            color: rgb(11, 12, 31);
+            position: absolute;
+            right: 5px;
+            top: 12px;
+        font-size: 22px;
+        }
+        .logo img{
+            width:80px;
+            margin-bottom: 30px;
+            position: absolute;
+            top: -12px;
+            left: -18px;
+        }
+        section{
+            height: 600px;
+            width: 100%;
+            position: relative;
+        }
+        section .pasu p{
+            font-size: 22px;
+            max-width: 300px;
+            position: absolute;
+            top: -7px;
+        left: auto;
+        }
+        section .pasu .supmit {
+            padding: 0px 20px;
+            text-decoration: none;
+            background-color:  #1e4465b8;
+            border-radius: 5px;
+            border: solid black 1px;
+            font-size:30px ;
+            position: absolute;
+            top: 129px;
+            left: 1px;
+            transition-duration: 0.9s;
+            transition-property: all;
+    
+        }
+        section .pasu .supmit a{
+            text-decoration: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+        }
+        section img{
+            width: 450px;
+            height: 311px;
+            position: absolute;
+            right:-4px;
+            top: 207px;
+            animation-name: img;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+            animation-play-state: running;
+            animation-duration: 1.5s;
+        }
+        @keyframes img{
+            0%{
+                position: absolute;
+                right: -4px;
+                top:207px;
+                border-bottom:solid 2px 3px #ffffff;
+        }
+            25%{
+                position: absolute;
+                right: -4px;
+                top: 160px;
+        }
+        }
+        footer{
+            width: inherit;
+            height: 100px;
+            display: flex;
+            position: relative;
+        }
+        .acounts{
+            position: absolute;
+            bottom: 0px;
+            left: 20px;
+            text-align: center;
+            float: right;
+        }
+        .acounts a{
+            padding: 2px;
+            text-decoration: none;
+            color: black;
+            font-size: 20px;
+            border-radius: 10px;
+            margin: 10px;
+        }
+        .acounts a img{
+            width: 30px;
+            height: 30px;
+        }
+        footer .developer{
+            width: 100%;
+        }
+        footer .developer span{
+            display: inline-block;
+            font-size: 20px;
+            color: rgb(133, 50, 112);
+        }
+        footer .developer h2{
+            margin-left:20px ;
+            display: inline;
+            font-size: 20px;
+        }
+        }
+        
